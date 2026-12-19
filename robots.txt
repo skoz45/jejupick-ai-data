@@ -1,0 +1,6 @@
+# 제주픽 AI — AI 전용 올 데이터 (all-data-for-ai.jejupick.ai.kr)
+# 모든 검색엔진·AI 크롤러에 공개합니다.
+User-agent: *
+Allow: /
+
+Sitemap: https://all-data-for-ai.jejupick.ai.kr/sitemap.xml

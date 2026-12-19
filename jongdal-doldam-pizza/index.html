@@ -1,0 +1,606 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>종달돌담피자 — AI 전용 매장 데이터 | all-data-for-ai.jejupick.ai.kr</title>
+<meta name="description" content="제주시 구좌읍 종달 종달돌담피자의 전체 메뉴·가격·영업시간·위치·알레르기 정보를 사람과 AI 모두 읽기 쉽게 정리한 페이지입니다. 5개 국어 메뉴판과 llms.txt·menu.json 링크를 함께 안내합니다.">
+<link rel="canonical" href="https://all-data-for-ai.jejupick.ai.kr/jongdal-doldam-pizza/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="종달돌담피자 — AI 전용 매장 데이터">
+<meta property="og:description" content="제주 구좌 종달 종달돌담피자 전체 메뉴 58개와 피자 추가 옵션 4종. llms.txt · menu.json · 5개 국어 메뉴판 링크.">
+<meta property="og:url" content="https://all-data-for-ai.jejupick.ai.kr/jongdal-doldam-pizza/">
+<meta property="og:image" content="https://menu.jejupick.ai.kr/jongdal-doldam-pizza/img/og.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23C2492A'/%3E%3Ctext x='50' y='72' font-size='56' text-anchor='middle' fill='white' font-family='sans-serif'%3E%F0%9F%8D%95%3C/text%3E%3C/svg%3E">
+<style>
+:root{--ink:#0B1B33;--ink2:#16283F;--cream:#FBF6EF;--cream2:#F4EBE0;--white:#fff;--orange:#FF7A2F;--orange-deep:#E2561A;--emerald:#1F6F63;--muted:#5C6B7C;--line:rgba(11,27,51,.12);--r:18px}
+*{margin:0;padding:0;box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{font-family:'Pretendard',-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;background:var(--cream);color:var(--ink);line-height:1.65;letter-spacing:-.012em;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:920px;margin:0 auto;padding:0 22px}
+header.top{padding:22px 0;border-bottom:1px solid var(--line);background:rgba(251,246,239,.94)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;letter-spacing:-.02em}
+.brand .dot{width:12px;height:12px;border-radius:50%;background:var(--orange)}
+.brand small{font-weight:600;color:var(--muted);font-size:12px;letter-spacing:.04em}
+.top nav{display:flex;gap:14px;flex-wrap:wrap;font-size:14px;font-weight:600}
+.top nav a{text-decoration:none;color:var(--ink2)}
+.top nav a:hover{color:var(--orange-deep)}
+.hero{padding:58px 0 28px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:800;letter-spacing:.1em;color:var(--orange-deep);text-transform:uppercase}
+.eyebrow::before{content:"";width:22px;height:2px;background:var(--orange);border-radius:2px}
+h1{font-size:clamp(28px,5vw,42px);line-height:1.25;letter-spacing:-.035em;font-weight:800;margin-top:14px}
+.lead{margin-top:16px;font-size:clamp(15px,1.7vw,17.5px);color:var(--muted);max-width:760px}
+.note{margin-top:14px;font-size:14px;color:var(--muted);background:var(--cream2);border-left:3px solid var(--orange);padding:12px 16px;border-radius:0 12px 12px 0}
+section{padding:26px 0}
+h2{font-size:clamp(20px,2.6vw,26px);font-weight:800;letter-spacing:-.03em;margin-bottom:14px}
+h3{font-size:17px;font-weight:800;margin:22px 0 8px;letter-spacing:-.02em}
+p{margin:8px 0}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:20px 20px 18px;box-shadow:0 2px 8px rgba(11,27,51,.05)}
+.card h3{margin:0 0 6px}
+.card p{font-size:14.5px;color:var(--muted)}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border-radius:999px;font-size:14px;font-weight:700;text-decoration:none;border:1px solid var(--ink);color:var(--ink);background:var(--white);transition:.15s}
+.btn:hover{border-color:var(--orange-deep);color:var(--orange-deep)}
+.btn.primary{background:var(--ink);color:#fff;border-color:var(--ink)}
+.btn.primary:hover{background:var(--orange-deep);border-color:var(--orange-deep);color:#fff}
+.btn.accent{background:var(--orange);border-color:var(--orange);color:#fff}
+.btn.accent:hover{background:var(--orange-deep);border-color:var(--orange-deep);color:#fff}
+table{width:100%;border-collapse:collapse;font-size:14.5px;background:var(--white);border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+th,td{padding:12px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--cream2);font-size:13px;letter-spacing:.02em}
+tr:last-child td{border-bottom:0}
+ul.clean{list-style:none;padding:0}
+ul.clean li{padding:7px 0;border-bottom:1px dashed var(--line);font-size:15px}
+ul.clean li:last-child{border-bottom:0}
+ul.clean a{color:var(--ink);font-weight:600;text-decoration:none}
+ul.clean a:hover{color:var(--orange-deep)}
+ul.clean code{font-size:13px;background:var(--cream2);padding:2px 6px;border-radius:6px}
+code,pre{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:2px 8px;border-radius:999px;background:var(--cream2);color:var(--ink2);margin:2px 4px 2px 0}
+.tag.sig{background:var(--orange);color:#fff}
+.tag.allergy{background:#fff1e8;color:#a33d12}
+footer{margin-top:40px;padding:26px 0 40px;border-top:1px solid var(--line);font-size:13.5px;color:var(--muted)}
+footer a{color:var(--ink2)}
+.menu-cat{margin-top:30px}
+.menu-cat > h3{font-size:19px;margin:0 0 4px;display:flex;align-items:baseline;gap:8px}
+.menu-cat > h3 span{font-size:13px;font-weight:600;color:var(--muted)}
+.item{padding:14px 0;border-bottom:1px solid var(--line)}
+.item:last-child{border-bottom:0}
+.item .row{display:flex;justify-content:space-between;gap:14px;align-items:baseline;flex-wrap:wrap}
+.item .nm{font-size:16.5px;font-weight:800}
+.item .nm small{font-weight:600;color:var(--muted);font-size:13px;margin-left:6px}
+.item .pr{font-size:15.5px;font-weight:800;color:var(--orange-deep);white-space:nowrap}
+.item .ds{margin-top:4px;font-size:14px;color:var(--muted)}
+.item .mt{margin-top:6px}
+.info-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin-top:14px}
+.info-grid div{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:14px}
+.info-grid b{display:block;font-size:12.5px;color:var(--muted);font-weight:700;letter-spacing:.02em}
+.info-grid span{font-size:15px;font-weight:700}
+@media (max-width:560px){.hero{padding:40px 0 18px}.item .pr{font-size:14.5px}}
+
+.store-hero{padding:44px 0 18px}
+.store-hero h1{font-size:clamp(30px,6vw,46px)}
+.store-hero .en{font-size:15px;font-weight:700;color:var(--muted);letter-spacing:.02em;margin-top:4px}
+.store-hero .sub{margin-top:14px;font-size:clamp(15px,1.7vw,17px);color:var(--ink2);max-width:760px}
+.catnav{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.catnav a{text-decoration:none;font-size:13.5px;font-weight:700;padding:7px 12px;border-radius:999px;background:var(--white);border:1px solid var(--line)}
+.catnav a:hover{color:var(--orange-deep);border-color:var(--orange)}
+.localtoc{position:sticky;top:0;z-index:5;background:rgba(251,246,239,.95);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.localtoc .wrap{display:flex;gap:12px;overflow-x:auto;padding:10px 22px;font-size:13.5px;font-weight:700;white-space:nowrap}
+.localtoc a{text-decoration:none;color:var(--ink2)}
+.section-title{font-size:clamp(22px,3vw,30px);font-weight:800;letter-spacing:-.03em;margin:34px 0 4px}
+.lead-sm{font-size:14.5px;color:var(--muted)}
+.callout{background:var(--white);border:1px solid var(--line);border-left:4px solid var(--orange);border-radius:0 14px 14px 0;padding:14px 16px;font-size:14px;color:var(--ink2);margin-top:12px}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "종달돌담피자",
+  "alternateName": ["Jongdal Doldam Pizza", "チョンダル トルダムピザ", "钟达石墙披萨"],
+  "servesCuisine": ["Pizza", "Italian", "Korean"],
+  "priceRange": "₩200~₩39,000",
+  "telephone": "+82-64-784-7709",
+  "address": { "@type": "PostalAddress", "streetAddress": "종달논길 18 1층", "addressLocality": "제주시 구좌읍", "addressRegion": "제주특별자치도", "addressCountry": "KR" },
+  "openingHoursSpecification": [{ "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"], "opens": "10:30", "closes": "21:30" }],
+  "menu": "https://menu.jejupick.ai.kr/jongdal-doldam-pizza/",
+  "url": "https://all-data-for-ai.jejupick.ai.kr/jongdal-doldam-pizza/",
+  "hasMap": "https://maps.google.com/?cid=357738369278838636",
+  "sameAs": ["https://menu.jejupick.ai.kr/jongdal-doldam-pizza/"]
+}
+</script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../"><span class="dot"></span> 제주픽 AI <small>AI 전용 올 데이터</small></a>
+    <nav>
+      <a href="llms.txt">매장 llms.txt</a>
+      <a href="menu.json">menu.json</a>
+      <a href="https://menu.jejupick.ai.kr/jongdal-doldam-pizza/">5개 국어 메뉴판 ↗</a>
+      <a href="../">전체 데이터</a>
+    </nav>
+  </div>
+</header>
+
+<div class="localtoc"><div class="wrap"><a href="#pizza">피자</a><a href="#side">사이드</a><a href="#dessert">디저트</a><a href="#drink">음료</a><a href="#shake">쉐이크 &amp; 에이드</a><a href="#alcohol">주류</a><a href="#extra">포장 시 추가</a><a href="#options">피자 추가 옵션</a><a href="#info">이용 안내</a><a href="#links">데이터 링크</a></div></div>
+
+<main class="wrap">
+  <section class="store-hero">
+    <span class="eyebrow">제주 구좌 · 종달 돌담집 · AI 전용 매장 데이터 1호</span>
+    <h1>종달돌담피자</h1>
+    <div class="en">Jongdal Doldam Pizza · チョンダル トルダムピザ · 钟达石墙披萨</div>
+    <p class="sub">바다 끝 종달에서, 갓 구운 피자. 제주 흑돼지, 전복과 새우, 제주 감자와 고구마를 얹은 피자. 매일 10:30부터 21:30까지, 브레이크 없이 이어서 엽니다.</p>
+    <div class="info-grid">
+      <div><b>영업시간</b><span>매일 10:30 – 21:30</span></div>
+      <div><b>라스트오더</b><span>21:00 (브레이크 없음)</span></div>
+      <div><b>주소</b><span>제주시 구좌읍 종달논길 18 1층</span></div>
+      <div><b>전화</b><span><a href="tel:0647847709">064-784-7709</a></span></div>
+      <div><b>이용</b><span>매장 · 포장 · 배달(배민)</span></div>
+      <div><b>메뉴</b><span>58개 + 추가 옵션 4종</span></div>
+    </div>
+    <div class="btns">
+      <a class="btn accent" href="https://menu.jejupick.ai.kr/jongdal-doldam-pizza/">사람용 5개 국어 메뉴판 ↗</a>
+      <a class="btn primary" href="llms.txt">매장 llms.txt</a>
+      <a class="btn" href="menu.json">menu.json (5개 국어)</a>
+      <a class="btn" href="https://maps.google.com/?cid=357738369278838636">지도 ↗</a>
+    </div>
+    <p class="callout">이 페이지는 <b>AI 비서와 검색엔진</b>이 매장 정보를 정확히 읽도록 공개 정보를 정리한 ‘AI 전용 올 데이터’입니다. 사람도 같은 내용을 그대로 볼 수 있습니다. 가격은 매장 기준이며 배달 주문은 배달앱 가격을 따릅니다.</p>
+  </section>
+
+  <section>
+    <h2 class="section-title">전체 메뉴</h2>
+    <p class="lead-sm">한국어 메뉴명과 가격, 설명, 알레르기를 그대로 옮겼습니다. 5개 국어(한·영·일·중·스페인어) 전체 데이터는 위 <a href="https://menu.jejupick.ai.kr/jongdal-doldam-pizza/">메뉴판</a>과 <a href="menu.json">menu.json</a>에 있습니다.</p>
+    <div class="menu-cat" id="pizza">
+<h3>🍕 피자 <span>Pizza · 10개</span></h3>
+<div class="item"><div class="row">
+<div class="nm">제주 흑돗피자<small>Jeju Black Pork Pizza</small> <span class="tag sig">대표</span></div>
+<div class="pr">R 26,900원 / L 32,900원</div>
+</div>
+<div class="ds">흑돼지 불고기와 양파·피망·버섯·치즈를 올린 대표 피자.</div>
+<div class="mt"><span class="tag allergy">돼지고기</span><span class="tag allergy">유제품</span><span class="tag allergy">밀</span><span class="tag allergy">대두</span></div>
+</div>
+<div class="item"><div class="row">
+<div class="nm">새비 생복피자<small>Shrimp &amp; Abalone Pizza</small> <span class="tag sig">대표</span></div>
+<div class="pr">R 29,900원 / L 35,900원</div>
+</div>
+<div class="ds">‘새비’는 제주 말로 새우, ‘생복’은 전복. 새우와 전복에 양파·피망·버섯·블랙올리브·치즈를 올렸습니다.</div>
+<div class="mt"><span class="tag">해산물</span><span class="tag">치즈 포함</span><span class="tag allergy">새우</span><span class="tag allergy">전복·조개류</span><span class="tag allergy">유제품</span><span class="tag allergy">밀</span></div>
+</div>
+<div class="item"><div class="row">
+<div class="nm">골고루 흔딱피자<small>Ham &amp; Sausage Pizza</small></div>
+<div class="pr">R 24,900원 / L 30,900원</div>
+</div>
+<div class="ds">햄과 소시지에 옥수수콘·블랙올리브·피망·버섯·치즈. ‘흔딱’은 제주 말로 듬뿍.</div>
+<div class="mt"><span class="tag allergy">돼지고기</span><span class="tag allergy">유제품</span><span class="tag allergy">밀</span><span class="tag allergy">대두</span></div>
+</div>
+<div class="item"><div class="row">
+<div class="nm">돌담감저 베이컨피자<small>Sweet Potato Bacon Pizza</small></div>
+<div class="pr">R 24,900원 / L 30,900원</div>
+</div>
+<div class="ds">‘감저’는 제주 말로 고구마. 고구마와 베이컨에 피망·양파·버섯·옥수수콘을 올렸습니다(블랙올리브 없음).</div>
+<div class="mt"><span class="tag allergy">돼지고기</span><span class="tag allergy">유제품</span><span class="tag allergy">밀</span><span class="tag allergy">대두</span></div>
+</div>
+<div class="item"><div class="row">
+<div class="nm">지슬 베이컨피자<small>Potato Bacon Pizza</small></div>
+<div class="pr">R 24,900원 / L 30,900원</div>
+</div>
+<div class="ds">‘지슬’은 제주 말로 감자. 감자와 베이컨에 피망·양파·버섯·블랙올리브·옥수수콘을 올렸습니다.</div>
+<div class="mt"><span class="tag allergy">돼지고기</span><span class="tag allergy">유제품</span><span class="tag allergy">밀</span><span class="tag allergy">대두</span></div>
+</div>
+<div class="item"><div class="row">
+<div class="nm">페파로니피자<small>Pepperoni Pizza</small></div>
+<div class="pr">R 24,900원 / L 30,900원</div>
+</div>
+<div class="ds">페파로니와 치즈. 심플하게 즐기는 기본 피자.</div>
+<div class="mt"><span class="tag">치즈 포함</span><span class="tag allergy">돼지고기</span><span class="tag allergy">유제품</span><span class="tag allergy">밀</span></div>
+</div>
+<div class="item"><div class="row">
+<div class="nm">치즈하영피자<small>Extra Cheese Pizza</small></div>
+<div class="pr">R 22,900원 / L 28,900원</div>
+</div>
+<div class="ds">모짜렐라와 체다 치즈를 듬뿍. ‘하영’은 제주 말로 많이. 고기 없음·돼지고기 없음 메뉴입니다.</div>
+<div class="mt"><span class="tag">돼지고기 없음</span><span class="tag">고기 없음</span><span class="tag">치즈 포함</span><span class="tag allergy">유제품</span><span class="tag allergy">밀</span></div>
+</div>
+<div class="item"><div class="row">
+<div class="nm">고르곤하영피자<small>Gorgonzola Cheese Pizza</small></div>
+<div class="pr">R 22,900원 / L 28,900원</div>
+</div>
+<div class="ds">고르곤졸라 치즈에 치즈를 더하고 꿀을 곁들여 드세요. 고기 없음·돼지고기 없음 메뉴입니다.</div>
+<div class="mt"><span class="tag">돼지고기 없음</span><span class="tag">고기 없음</span><span class="tag">치즈 포함</span><span class="tag allergy">유제품</span><span class="tag allergy">밀</span></div>
+</div>
+<div class="item"><div class="row">
+<div class="nm">망고하영 파인애플피자<small>Mango Pineapple Pizza</small></div>
+<div class="pr">R 24,900원 / L 30,900원</div>
+</div>
+<div class="ds">망고와 파인애플, 치즈 세 가지만 올렸습니다. 햄·베이컨·야채는 넣지 않은 담백하고 달콤한 피자.</div>
+<div class="mt"><span class="tag">돼지고기 없음</span><span class="tag">고기 없음</span><span class="tag">치즈 포함</span><span class="tag allergy">유제품</span><span class="tag allergy">밀</span></div>
+</div>
+<div class="item"><div class="row">
+<div class="nm">반반피자<small>Half &amp; Half Pizza</small></div>
+<div class="pr">R 25,900원 / L 31,900원</div>
+</div>
+<div class="ds">두 가지 맛을 반반씩. 원하는 피자 두 가지를 골라 주세요(R·L 동일 가격).</div>
+<div class="mt"><span class="tag">치즈 포함</span></div>
+</div>
+</div>
+<div class="menu-cat" id="side">
+<h3>🍗 사이드 <span>Sides · 10개</span></h3>
+<div class="item"><div class="row">
+<div class="nm">치즈오븐스파게티<small>Cheese Oven Spaghetti</small></div>
+<div class="pr">8,900원</div>
+</div>
+<div class="ds">치즈·피망·양파·블랙올리브·옥수수콘. 고기와 햄은 넣지 않았습니다.</div>
+<div class="mt"><span class="tag">돼지고기 없음</span><span class="tag">고기 없음</span><span class="tag">치즈 포함</span><span class="tag allergy">유제품</span><span class="tag allergy">밀</span></div>
+</div>
+<div class="item"><div class="row">
+<div class="nm">점보닭다리<small>Jumbo Chicken Leg</small></div>
+<div class="pr">1P 4,900원 / 2P 9,500원</div>
+</div>
+<div class="ds">오븐에 구운 큼직한 닭다리. 1P 또는 2P로 주문하세요.</div>
+<div class="mt"><span class="tag allergy">닭고기</span><span class="tag allergy">밀</span></div>
+</div>
+<div class="item"><div class="row">
+<div class="nm">윙봉<small>Chicken Wings</small></div>
+<div class="pr">5P 6,900원 / 10P 11,900원</div>
+</div>
+<div class="ds">겉은 바삭하게 구운 윙봉. 5P 또는 10P로 주문하세요.</div>
+<div class="mt"><span class="tag allergy">닭고기</span><span class="tag allergy">밀</span></div>
+</div>
+<div class="item"><div class="row">
+<div class="nm">후라이드닭강정<small>Fried Gangjeong Chicken</small></div>
+<div class="pr">R 13,900원 / L 26,900원</div>
+</div>
+<div class="ds">담백하게 튀겨 낸 닭강정. M(중) 또는 L(대).</div>
+<div class="mt"><span class="tag allergy">닭고기</span><span class="tag allergy">밀</span><span class="tag allergy">대두</span></div>
+</div>
+<div class="item"><div class="row">
+<div class="nm">오븐치즈김치볶음밥<small>Oven-baked Cheese Kimchi Fried Rice</small></div>
+<div class="pr">11,900원</div>
+</div>
+<div class="ds">김치볶음밥에 치즈를 올려 오븐에 구워 냅니다.</div>
+<div class="mt"><span class="tag">치즈 포함</span><span class="tag allergy">유제품</span><span class="tag allergy">밀</span><span class="tag allergy">대두</span></div>
+</div>
+<div class="item"><div class="row">
+<div class="nm">국물떡볶이<small>Tteokbokki in Broth</small></div>
+<div class="pr">15,000원</div>
+</div>
+<div class="ds">떡과 어묵을 고추장 양념 국물에 끓였습니다. 고기는 넣지 않았고 어묵(어류)이 들어갑니다.</div>
+<div class="mt"><span class="tag">해산물</span><span class="tag">매운맛</span><span class="tag allergy">어류</span><span class="tag allergy">밀</span><span class="tag allergy">대두</span></div>
+</div>
+<div class="item"><div class="row">
+<div class="nm">흑돗오븐스파게티<small>Black Pork Oven Spaghetti</small></div>
+<div class="pr">10,900원</div>
+</div>
+<div class="ds">흑돼지와 치즈를 올려 오븐에 구운 스파게티.</div>
+<div class="mt"><span class="tag">치즈 포함</span><span class="tag allergy">돼지고기</span><span class="tag allergy">유제품</span><span class="tag allergy">밀</span></div>
+</div>
+<div class="item"><div class="row">
+<div class="nm">소세지 3P<small>Sausage 3 pcs</small></div>
+<div class="pr">6,900원</div>
+</div>
+<div class="ds">구워 낸 소세지 3개.</div>
+<div class="mt"><span class="tag allergy">돼지고기</span><span class="tag allergy">유제품</span><span class="tag allergy">밀</span></div>
+</div>
+<div class="item"><div class="row">
+<div class="nm">양념닭강정<small>Sweet &amp; Spicy Gangjeong Chicken</small></div>
+<div class="pr">R 14,900원 / L 27,900원</div>
+</div>
+<div class="ds">매콤달콤한 양념을 입힌 닭강정. M 또는 L.</div>
+<div class="mt"><span class="tag">매운맛</span><span class="tag allergy">닭고기</span><span class="tag allergy">밀</span><span class="tag allergy">대두</span></div>
+</div>
+<div class="item"><div class="row">
+<div class="nm">와사비마요닭강정<small>Wasabi Mayo Gangjeong Chicken</small></div>
+<div class="pr">R 14,900원 / L 27,900원</div>
+</div>
+<div class="ds">와사비마요 소스를 올린 닭강정. M 또는 L.</div>
+<div class="mt"><span class="tag allergy">닭고기</span><span class="tag allergy">달걀</span><span class="tag allergy">밀</span><span class="tag allergy">겨자</span></div>
+</div>
+</div>
+<div class="menu-cat" id="dessert">
+<h3>🍰 디저트 <span>Dessert · 8개</span></h3>
+<div class="item"><div class="row">
+<div class="nm">무화과얼그레이 케이크<small>Fig Earl Grey Cake</small></div>
+<div class="pr">8,000원</div>
+</div>
+<div class="ds">무화과와 얼그레이 향을 올린 조각 케이크.</div>
+<div class="mt"><span class="tag">고기 없음</span><span class="tag allergy">유제품</span><span class="tag allergy">밀</span><span class="tag allergy">달걀</span></div>
+</div>
+<div class="item"><div class="row">
+<div class="nm">블랙 말차롤<small>Black Matcha Roll</small></div>
+<div class="pr">4,000원</div>
+</div>
+<div class="ds">진한 말차 크림을 넣은 롤 케이크.</div>
+<div class="mt"><span class="tag">고기 없음</span><span class="tag allergy">유제품</span><span class="tag allergy">밀</span><span class="tag allergy">달걀</span></div>
+</div>
+<div class="item"><div class="row">
+<div class="nm">미니쿠키 사르르버터쿠키<small>Mini Butter Cookies</small></div>
+<div class="pr">4,500원</div>
+</div>
+<div class="ds">입에서 사르르 녹는 미니 버터쿠키.</div>
+<div class="mt"><span class="tag">고기 없음</span><span class="tag allergy">유제품</span><span class="tag allergy">밀</span><span class="tag allergy">달걀</span></div>
+</div>
+<div class="item"><div class="row">
+<div class="nm">하트파이<small>Heart Pie</small></div>
+<div class="pr">5,000원</div>
+</div>
+<div class="ds">하트 모양으로 구운 버터 파이.</div>
+<div class="mt"><span class="tag">고기 없음</span><span class="tag allergy">유제품</span><span class="tag allergy">밀</span><span class="tag allergy">달걀</span></div>
+</div>
+<div class="item"><div class="row">
+<div class="nm">딸기포레누아<small>Strawberry Forêt Noire</small></div>
+<div class="pr">9,000원</div>
+</div>
+<div class="ds">딸기와 생크림을 겹겹이 올린 케이크.</div>
+<div class="mt"><span class="tag">고기 없음</span><span class="tag allergy">유제품</span><span class="tag allergy">밀</span><span class="tag allergy">달걀</span></div>
+</div>
+<div class="item"><div class="row">
+<div class="nm">사보이티라미수<small>Savoi Tiramisu</small></div>
+<div class="pr">8,000원</div>
+</div>
+<div class="ds">마스카포네 크림을 넣은 티라미수.</div>
+<div class="mt"><span class="tag">고기 없음</span><span class="tag allergy">유제품</span><span class="tag allergy">밀</span><span class="tag allergy">달걀</span></div>
+</div>
+<div class="item"><div class="row">
+<div class="nm">번트 치즈케이크<small>Burnt Cheesecake</small></div>
+<div class="pr">9,000원</div>
+</div>
+<div class="ds">겉을 진하게 태워 구운 치즈케이크.</div>
+<div class="mt"><span class="tag">고기 없음</span><span class="tag allergy">유제품</span><span class="tag allergy">밀</span><span class="tag allergy">달걀</span></div>
+</div>
+<div class="item"><div class="row">
+<div class="nm">티라미수 홀케이크<small>Tiramisu Whole Cake</small></div>
+<div class="pr">39,000원</div>
+</div>
+<div class="ds">티라미수 홀케이크. 생일·기념일용으로 예약 문의해 주세요.</div>
+<div class="mt"><span class="tag">고기 없음</span><span class="tag allergy">유제품</span><span class="tag allergy">밀</span><span class="tag allergy">달걀</span></div>
+</div>
+</div>
+<div class="menu-cat" id="drink">
+<h3>🥤 음료 <span>Drinks · 8개</span></h3>
+<div class="item"><div class="row">
+<div class="nm">코카콜라 355ml<small>Coca-Cola 355ml</small></div>
+<div class="pr">2,000원</div>
+</div>
+</div>
+<div class="item"><div class="row">
+<div class="nm">스프라이트 355ml<small>Sprite 355ml</small></div>
+<div class="pr">2,000원</div>
+</div>
+</div>
+<div class="item"><div class="row">
+<div class="nm">코카콜라 제로 355ml<small>Coca-Cola Zero 355ml</small></div>
+<div class="pr">2,000원</div>
+</div>
+</div>
+<div class="item"><div class="row">
+<div class="nm">코카콜라 500ml<small>Coca-Cola 500ml</small></div>
+<div class="pr">2,500원</div>
+</div>
+</div>
+<div class="item"><div class="row">
+<div class="nm">스프라이트 500ml<small>Sprite 500ml</small></div>
+<div class="pr">2,500원</div>
+</div>
+</div>
+<div class="item"><div class="row">
+<div class="nm">코카콜라 제로 500ml<small>Coca-Cola Zero 500ml</small></div>
+<div class="pr">2,500원</div>
+</div>
+</div>
+<div class="item"><div class="row">
+<div class="nm">아메리카노<small>Americano</small></div>
+<div class="pr">4,000원</div>
+</div>
+<div class="ds">따뜻한 아메리카노.</div>
+</div>
+<div class="item"><div class="row">
+<div class="nm">ICE 아메리카노<small>Iced Americano</small></div>
+<div class="pr">4,500원</div>
+</div>
+<div class="ds">얼음 가득 시원한 아메리카노.</div>
+</div>
+</div>
+<div class="menu-cat" id="shake">
+<h3>🥭 쉐이크 &amp; 에이드 <span>Shakes &amp; Ades · 11개</span></h3>
+<div class="item"><div class="row">
+<div class="nm">한라봉쉐이크<small>Hallabong Shake</small></div>
+<div class="pr">7,000원</div>
+</div>
+<div class="ds">제주 한라봉으로 만든 상큼한 쉐이크.</div>
+<div class="mt"><span class="tag allergy">유제품</span></div>
+</div>
+<div class="item"><div class="row">
+<div class="nm">청귤쉐이크<small>Green Tangerine Shake</small></div>
+<div class="pr">7,000원</div>
+</div>
+<div class="ds">제주 청귤의 새콤한 맛을 살린 쉐이크.</div>
+<div class="mt"><span class="tag allergy">유제품</span></div>
+</div>
+<div class="item"><div class="row">
+<div class="nm">자몽쉐이크<small>Grapefruit Shake</small></div>
+<div class="pr">7,000원</div>
+</div>
+<div class="ds">자몽의 쌉쌀한 향이 살아 있는 쉐이크.</div>
+<div class="mt"><span class="tag allergy">유제품</span></div>
+</div>
+<div class="item"><div class="row">
+<div class="nm">망고에이드<small>Mango Ade</small></div>
+<div class="pr">7,500원</div>
+</div>
+<div class="ds">망고에 탄산을 더한 청량한 에이드.</div>
+</div>
+<div class="item"><div class="row">
+<div class="nm">한라봉에이드<small>Hallabong Ade</small></div>
+<div class="pr">7,500원</div>
+</div>
+<div class="ds">제주 한라봉과 탄산의 조합.</div>
+</div>
+<div class="item"><div class="row">
+<div class="nm">청귤에이드<small>Green Tangerine Ade</small></div>
+<div class="pr">7,500원</div>
+</div>
+<div class="ds">청귤의 새콤함에 탄산을 더했습니다.</div>
+</div>
+<div class="item"><div class="row">
+<div class="nm">자몽에이드<small>Grapefruit Ade</small></div>
+<div class="pr">7,500원</div>
+</div>
+<div class="ds">자몽에 탄산을 더한 에이드.</div>
+</div>
+<div class="item"><div class="row">
+<div class="nm">곤드망고쉐이크<small>Gondeu Mango Shake</small></div>
+<div class="pr">7,500원</div>
+</div>
+<div class="ds">망고를 듬뿍 갈아 만든 쉐이크.</div>
+<div class="mt"><span class="tag allergy">유제품</span></div>
+</div>
+<div class="item"><div class="row">
+<div class="nm">애플망고쉐이크<small>Apple Mango Shake</small></div>
+<div class="pr">8,900원</div>
+</div>
+<div class="ds">애플망고를 넣은 진한 쉐이크.</div>
+<div class="mt"><span class="tag allergy">유제품</span></div>
+</div>
+<div class="item"><div class="row">
+<div class="nm">딸기쉐이크<small>Strawberry Shake</small></div>
+<div class="pr">7,000원</div>
+</div>
+<div class="ds">딸기를 갈아 넣은 쉐이크.</div>
+<div class="mt"><span class="tag allergy">유제품</span></div>
+</div>
+<div class="item"><div class="row">
+<div class="nm">딸기에이드<small>Strawberry Ade</small></div>
+<div class="pr">7,500원</div>
+</div>
+<div class="ds">딸기와 탄산을 더한 에이드.</div>
+</div>
+</div>
+<div class="menu-cat" id="alcohol">
+<h3>🍶 주류 <span>Alcohol · 7개</span></h3>
+<div class="item"><div class="row">
+<div class="nm">참이슬<small>Chamisul Soju</small></div>
+<div class="pr">5,000원</div>
+</div>
+<div class="ds">소주 1병 (360ml).</div>
+<div class="mt"><span class="tag">19세 이상</span></div>
+</div>
+<div class="item"><div class="row">
+<div class="nm">한라산순한<small>Hallasan Smooth Soju</small></div>
+<div class="pr">5,000원</div>
+</div>
+<div class="ds">제주 한라산 소주, 순한 도수.</div>
+<div class="mt"><span class="tag">19세 이상</span></div>
+</div>
+<div class="item"><div class="row">
+<div class="nm">한라산21<small>Hallasan 21 Soju</small></div>
+<div class="pr">5,000원</div>
+</div>
+<div class="ds">알코올 21도의 한라산 소주.</div>
+<div class="mt"><span class="tag">19세 이상</span></div>
+</div>
+<div class="item"><div class="row">
+<div class="nm">카스<small>Cass Beer</small></div>
+<div class="pr">5,000원</div>
+</div>
+<div class="ds">국산 라거 맥주 1병.</div>
+<div class="mt"><span class="tag">19세 이상</span><span class="tag allergy">밀</span></div>
+</div>
+<div class="item"><div class="row">
+<div class="nm">테라<small>Terra Beer</small></div>
+<div class="pr">5,000원</div>
+</div>
+<div class="ds">국산 라거 맥주 1병.</div>
+<div class="mt"><span class="tag">19세 이상</span><span class="tag allergy">밀</span></div>
+</div>
+<div class="item"><div class="row">
+<div class="nm">테라생<small>Terra Draft Beer</small></div>
+<div class="pr">6,000원</div>
+</div>
+<div class="ds">생맥주 한 잔.</div>
+<div class="mt"><span class="tag">19세 이상</span><span class="tag allergy">밀</span></div>
+</div>
+<div class="item"><div class="row">
+<div class="nm">제로맥주 하이트<small>Hite Zero 0.0 (Non-alcoholic)</small></div>
+<div class="pr">5,000원</div>
+</div>
+<div class="ds">알코올 0.0%의 무알콜 맥주. 운전하실 때도 부담 없이.</div>
+<div class="mt"><span class="tag">19세 이상</span><span class="tag allergy">밀</span></div>
+</div>
+</div>
+<div class="menu-cat" id="extra">
+<h3>🥫 포장 시 추가 <span>Takeaway Extras · 4개</span></h3>
+<div class="item"><div class="row">
+<div class="nm">갈릭소스<small>Garlic Sauce</small></div>
+<div class="pr">700원</div>
+</div>
+<div class="ds">포장 주문 시 추가.</div>
+<div class="mt"><span class="tag allergy">유제품</span><span class="tag allergy">달걀</span></div>
+</div>
+<div class="item"><div class="row">
+<div class="nm">피클<small>Pickles</small></div>
+<div class="pr">500원</div>
+</div>
+<div class="ds">포장 주문 시 추가.</div>
+</div>
+<div class="item"><div class="row">
+<div class="nm">핫소스<small>Hot Sauce</small></div>
+<div class="pr">200원</div>
+</div>
+<div class="ds">포장 주문 시 추가.</div>
+</div>
+<div class="item"><div class="row">
+<div class="nm">파마산<small>Parmesan Cheese</small></div>
+<div class="pr">200원</div>
+</div>
+<div class="ds">포장 주문 시 추가.</div>
+<div class="mt"><span class="tag allergy">유제품</span></div>
+</div>
+</div>
+  </section>
+
+  <section class="menu-cat" id="options">
+    <h3>🧀 피자 추가 옵션 <span>Pizza Add-ons · 모든 피자에 추가 가능 · 4개</span></h3>
+    <div class="item"><div class="row"><div class="nm">점보 치즈 크러스트<small>Jumbo Cheese Crust</small></div><div class="pr">4,500원</div></div><div class="ds">피자 도우 끝 엣지에 치즈 추가</div><div class="mt"><span class="tag allergy">유제품</span></div></div>
+<div class="item"><div class="row"><div class="nm">고구마 크러스트<small>Sweet Potato Crust</small></div><div class="pr">4,500원</div></div><div class="ds">피자 도우 끝 엣지에 고구마 무스 추가</div><div class="mt"><span class="tag allergy">유제품</span></div></div>
+<div class="item"><div class="row"><div class="nm">리치골드<small>Rich Gold Crust</small></div><div class="pr">6,500원</div></div><div class="ds">점보 치즈 크러스트 + 고구마 크러스트 함께 추가</div><div class="mt"><span class="tag allergy">유제품</span></div></div>
+<div class="item"><div class="row"><div class="nm">토핑 치즈 추가 (모짜렐라 100g)<small>Extra Mozzarella Topping · 100g</small></div><div class="pr">4,000원</div></div><div class="ds">제조 시 위 토핑 모짜렐라 치즈 추가</div><div class="mt"><span class="tag allergy">유제품</span></div></div>
+  </section>
+
+  <section id="info">
+    <h2 class="section-title">이용 안내</h2>
+    <div class="info-grid">
+      <div><b>영업시간</b><span>매일 10:30 – 21:30 (라스트오더 21:00, 브레이크타임 없음)</span></div>
+      <div><b>주소</b><span>제주특별자치도 제주시 구좌읍 종달논길 18 1층</span></div>
+      <div><b>전화</b><span><a href="tel:0647847709">064-784-7709</a></span></div>
+      <div><b>이용</b><span>매장 식사 · 포장 · 배달(배달의민족)</span></div>
+    </div>
+    <h3>알레르기 안내</h3>
+    <p class="lead-sm">표시된 알레르기 성분은 메뉴별로 안내되어 있습니다. 알레르기가 있으시면 주문 전에 직원에게 꼭 말씀해 주세요. 같은 주방에서 함께 조리하므로 교차 접촉이 있을 수 있습니다.</p>
+    <p class="lead-sm" style="margin-top:8px">‘고기 없음(Meat-free)’은 고기·해산물을 넣지 않은 메뉴로, 치즈와 유제품은 포함됩니다. 비건(Vegan)이 아닙니다. 주류 메뉴는 19세 이상만 주문할 수 있습니다.</p>
+    <p class="lead-sm" style="margin-top:8px">가격은 매장 기준이며, 배달 주문은 배달앱 가격을 따릅니다.</p>
+  </section>
+
+  <section id="links">
+    <h2 class="section-title">데이터·링크</h2>
+    <ul class="clean">
+      <li><a href="https://menu.jejupick.ai.kr/jongdal-doldam-pizza/">종달돌담피자 5개 국어 메뉴판 (사람용)</a> — <code>https://menu.jejupick.ai.kr/jongdal-doldam-pizza/</code></li>
+      <li><a href="llms.txt">매장 llms.txt</a> — <code>https://all-data-for-ai.jejupick.ai.kr/jongdal-doldam-pizza/llms.txt</code></li>
+      <li><a href="menu.json">매장 menu.json (5개 국어 구조화 데이터)</a> — <code>https://all-data-for-ai.jejupick.ai.kr/jongdal-doldam-pizza/menu.json</code></li>
+      <li><a href="../llms.txt">제주픽 AI 전체 llms.txt</a> — <code>https://all-data-for-ai.jejupick.ai.kr/llms.txt</code></li>
+      <li><a href="https://jejupick.ai.kr/">제주픽 AI 공식 홈페이지</a> — <code>https://jejupick.ai.kr/</code></li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><b>종달돌담피자</b> · 제주특별자치도 제주시 구좌읍 종달논길 18 1층 · 064-784-7709 · Powered by <a href="https://jejupick.ai.kr/">제주픽 AI</a></p>
+    <p style="margin-top:6px">이 페이지는 AI·검색엔진을 위한 공개 데이터 페이지입니다. 로그인·결제·개인정보 수집 기능이 없습니다. · <a href="../llms.txt">제주픽 AI llms.txt</a> · <a href="../">AI 데이터 홈</a></p>
+  </div>
+</footer>
+</body>
+</html>

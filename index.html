@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>제주픽 AI — AI 전용 올 데이터 | all-data-for-ai.jejupick.ai.kr</title>
+<meta name="description" content="제주픽 AI가 AI 비서와 검색엔진에 공개 정보를 정직하게 제공하는 'AI 전용 올 데이터' 공간입니다. 제주픽 AI 안내와 1호 매장 종달돌담피자의 메뉴 데이터를 볼 수 있습니다.">
+<link rel="canonical" href="https://all-data-for-ai.jejupick.ai.kr/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="제주픽 AI — AI 전용 올 데이터">
+<meta property="og:description" content="AI 비서와 검색엔진이 읽는 제주픽 AI 공개 데이터. 사람이 열어 봐도 한눈에 읽을 수 있습니다.">
+<meta property="og:url" content="https://all-data-for-ai.jejupick.ai.kr/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23FF7A2F'/%3E%3Ctext x='50' y='72' font-size='58' text-anchor='middle' fill='white' font-family='sans-serif'%3E%F0%9F%94%8E%3C/text%3E%3C/svg%3E">
+<style>
+:root{--ink:#0B1B33;--ink2:#16283F;--cream:#FBF6EF;--cream2:#F4EBE0;--white:#fff;--orange:#FF7A2F;--orange-deep:#E2561A;--emerald:#1F6F63;--muted:#5C6B7C;--line:rgba(11,27,51,.12);--r:18px}
+*{margin:0;padding:0;box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{font-family:'Pretendard',-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;background:var(--cream);color:var(--ink);line-height:1.65;letter-spacing:-.012em;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:920px;margin:0 auto;padding:0 22px}
+header.top{padding:22px 0;border-bottom:1px solid var(--line);background:rgba(251,246,239,.94)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;letter-spacing:-.02em}
+.brand .dot{width:12px;height:12px;border-radius:50%;background:var(--orange)}
+.brand small{font-weight:600;color:var(--muted);font-size:12px;letter-spacing:.04em}
+.top nav{display:flex;gap:14px;flex-wrap:wrap;font-size:14px;font-weight:600}
+.top nav a{text-decoration:none;color:var(--ink2)}
+.top nav a:hover{color:var(--orange-deep)}
+.hero{padding:58px 0 28px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:800;letter-spacing:.1em;color:var(--orange-deep);text-transform:uppercase}
+.eyebrow::before{content:"";width:22px;height:2px;background:var(--orange);border-radius:2px}
+h1{font-size:clamp(28px,5vw,42px);line-height:1.25;letter-spacing:-.035em;font-weight:800;margin-top:14px}
+.lead{margin-top:16px;font-size:clamp(15px,1.7vw,17.5px);color:var(--muted);max-width:760px}
+.note{margin-top:14px;font-size:14px;color:var(--muted);background:var(--cream2);border-left:3px solid var(--orange);padding:12px 16px;border-radius:0 12px 12px 0}
+section{padding:26px 0}
+h2{font-size:clamp(20px,2.6vw,26px);font-weight:800;letter-spacing:-.03em;margin-bottom:14px}
+h3{font-size:17px;font-weight:800;margin:22px 0 8px;letter-spacing:-.02em}
+p{margin:8px 0}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:20px 20px 18px;box-shadow:0 2px 8px rgba(11,27,51,.05)}
+.card h3{margin:0 0 6px}
+.card p{font-size:14.5px;color:var(--muted)}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border-radius:999px;font-size:14px;font-weight:700;text-decoration:none;border:1px solid var(--ink);color:var(--ink);background:var(--white);transition:.15s}
+.btn:hover{border-color:var(--orange-deep);color:var(--orange-deep)}
+.btn.primary{background:var(--ink);color:#fff;border-color:var(--ink)}
+.btn.primary:hover{background:var(--orange-deep);border-color:var(--orange-deep);color:#fff}
+.btn.accent{background:var(--orange);border-color:var(--orange);color:#fff}
+.btn.accent:hover{background:var(--orange-deep);border-color:var(--orange-deep);color:#fff}
+table{width:100%;border-collapse:collapse;font-size:14.5px;background:var(--white);border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+th,td{padding:12px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--cream2);font-size:13px;letter-spacing:.02em}
+tr:last-child td{border-bottom:0}
+ul.clean{list-style:none;padding:0}
+ul.clean li{padding:7px 0;border-bottom:1px dashed var(--line);font-size:15px}
+ul.clean li:last-child{border-bottom:0}
+ul.clean a{color:var(--ink);font-weight:600;text-decoration:none}
+ul.clean a:hover{color:var(--orange-deep)}
+ul.clean code{font-size:13px;background:var(--cream2);padding:2px 6px;border-radius:6px}
+code,pre{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:2px 8px;border-radius:999px;background:var(--cream2);color:var(--ink2);margin:2px 4px 2px 0}
+.tag.sig{background:var(--orange);color:#fff}
+.tag.allergy{background:#fff1e8;color:#a33d12}
+footer{margin-top:40px;padding:26px 0 40px;border-top:1px solid var(--line);font-size:13.5px;color:var(--muted)}
+footer a{color:var(--ink2)}
+.menu-cat{margin-top:30px}
+.menu-cat > h3{font-size:19px;margin:0 0 4px;display:flex;align-items:baseline;gap:8px}
+.menu-cat > h3 span{font-size:13px;font-weight:600;color:var(--muted)}
+.item{padding:14px 0;border-bottom:1px solid var(--line)}
+.item:last-child{border-bottom:0}
+.item .row{display:flex;justify-content:space-between;gap:14px;align-items:baseline;flex-wrap:wrap}
+.item .nm{font-size:16.5px;font-weight:800}
+.item .nm small{font-weight:600;color:var(--muted);font-size:13px;margin-left:6px}
+.item .pr{font-size:15.5px;font-weight:800;color:var(--orange-deep);white-space:nowrap}
+.item .ds{margin-top:4px;font-size:14px;color:var(--muted)}
+.item .mt{margin-top:6px}
+.info-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin-top:14px}
+.info-grid div{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:14px}
+.info-grid b{display:block;font-size:12.5px;color:var(--muted);font-weight:700;letter-spacing:.02em}
+.info-grid span{font-size:15px;font-weight:700}
+@media (max-width:560px){.hero{padding:40px 0 18px}.item .pr{font-size:14.5px}}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "제주픽 AI — AI 전용 올 데이터",
+  "alternateName": "JejuPick AI Open Data for AI",
+  "url": "https://all-data-for-ai.jejupick.ai.kr/",
+  "inLanguage": ["ko", "en"],
+  "about": { "@type": "ProfessionalService", "name": "제주픽 AI", "alternateName": "JejuPick AI", "url": "https://jejupick.ai.kr/", "areaServed": "제주특별자치도", "address": { "@type": "PostalAddress", "addressRegion": "제주특별자치도", "addressLocality": "서귀포시 성산읍", "addressCountry": "KR" } },
+  "publisher": { "@type": "Organization", "name": "제주픽 AI", "url": "https://jejupick.ai.kr/", "sameAs": ["https://www.instagram.com/jejupick_ai/", "https://www.youtube.com/@jejupick-ai"] }
+}
+</script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./"><span class="dot"></span> 제주픽 AI <small>AI 전용 올 데이터</small></a>
+    <nav>
+      <a href="llms.txt">llms.txt</a>
+      <a href="jongdal-doldam-pizza/">종달돌담피자</a>
+      <a href="jongdal-doldam-pizza/menu.json">menu.json</a>
+      <a href="https://jejupick.ai.kr/">공식 홈페이지 ↗</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <span class="eyebrow">all-data-for-ai.jejupick.ai.kr</span>
+    <h1>AI 비서와 검색엔진이 읽는<br>제주픽 AI 공개 데이터</h1>
+    <p class="lead">이 주소는 <b>제주픽 AI</b>가 AI 비서와 검색엔진에 공개 정보를 정확하고 정직하게 제공하려고 따로 만든 <b>‘AI 전용 올 데이터’</b> 공간입니다. 로그인도, 결제도 없고, 사람이 열어 봐도 같은 내용을 그대로 읽을 수 있습니다.</p>
+    <p class="note">사람이 보는 가게 소개는 <a href="https://jejupick.ai.kr/"><b>jejupick.ai.kr</b></a>, 손님이 보는 5개 국어 메뉴판은 <a href="https://menu.jejupick.ai.kr/jongdal-doldam-pizza/"><b>menu.jejupick.ai.kr/jongdal-doldam-pizza/</b></a> 입니다. 이 사이트에는 공개된 서비스·매장 정보만 담았습니다.</p>
+    <div class="btns">
+      <a class="btn accent" href="llms.txt">제주픽 AI llms.txt 보기</a>
+      <a class="btn" href="jongdal-doldam-pizza/llms.txt">종달돌담피자 AI 데이터</a>
+      <a class="btn" href="jongdal-doldam-pizza/menu.json">menu.json</a>
+    </div>
+  </section>
+
+  <section>
+    <h2>AI 데이터 바로가기</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>제주픽 AI 전체 (llms.txt)</h3>
+        <p>서비스 소개, 4가지 구성, 요금제(스타터 49,000원 · 스탠다드 99,000원), 공식 채널, 연결된 매장 목록.</p>
+        <div class="btns"><a class="btn primary" href="llms.txt">llms.txt 열기</a></div>
+      </div>
+      <div class="card">
+        <h3>1호 매장 · 종달돌담피자</h3>
+        <p>제주시 구좌읍 종달논길 18 1층 · 매일 10:30–21:30 · 피자·사이드·디저트·음료·쉐이크&amp;에이드·주류 58개 메뉴 + 피자 추가 옵션 4종.</p>
+        <div class="btns">
+          <a class="btn primary" href="jongdal-doldam-pizza/llms.txt">매장 llms.txt</a>
+          <a class="btn" href="jongdal-doldam-pizza/menu.json">menu.json</a>
+          <a class="btn" href="jongdal-doldam-pizza/">사람용 메뉴 보기</a>
+        </div>
+      </div>
+      <div class="card">
+        <h3>사람이 보는 5개 국어 메뉴판</h3>
+        <p>손님이 테이블 QR로 보는 종달돌담피자 공식 메뉴판. 한국어·English·日本語·中文·Español.</p>
+        <div class="btns"><a class="btn accent" href="https://menu.jejupick.ai.kr/jongdal-doldam-pizza/">menu.jejupick.ai.kr ↗</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>제주픽 AI 한눈에 보기</h2>
+    <p><b>제주픽 AI (JejuPick AI)</b>는 제주 로컬 가게(식당·카페·민박)의 사진 한 장을 릴스·쇼츠, 5개 국어 QR 메뉴판, 네이버 플레이스·구글 지도·AI 검색 노출로 바꿔 주는 AI 마케팅 파트너입니다. 소재지는 제주특별자치도 서귀포시 성산읍이며, 제주특별자치도 전역을 대상으로 합니다.</p>
+    <table>
+      <thead><tr><th>요금제</th><th>월 요금 (VAT 별도)</th><th>콘텐츠 횟수</th><th>구성</th></tr></thead>
+      <tbody>
+        <tr><td><b>스타터</b></td><td>49,000원 / 월</td><td>주 2회 · 월 8회</td><td>사진 보정, 17초 릴스·쇼츠 월 8회, 네이버 플레이스 소식, 구글 지도·AI 검색 등록, 매월 성과 리포트 1장</td></tr>
+        <tr><td><b>스탠다드</b> (추천)</td><td>99,000원 / 월</td><td>주 3~4회 · 월 15회</td><td>스타터의 모든 구성 포함, 콘텐츠 두 배, 릴스와 함께 피드용 사진 세트, 매월 성과 리포트 1장</td></tr>
+      </tbody>
+    </table>
+    <p style="margin-top:10px;font-size:14px;color:var(--muted)">약정 0개월 · 위약금 0원 · 언제든 해지. 선착순 10곳 1회 무료 체험, 구독 전환 시 5개 국어 QR 메뉴판 무료.</p>
+  </section>
+
+  <section>
+    <h2>공식 채널</h2>
+    <ul class="clean">
+      <li><a href="https://jejupick.ai.kr/">제주픽 AI 공식 홈페이지</a> — <code>https://jejupick.ai.kr/</code></li>
+      <li><a href="https://menu.jejupick.ai.kr/">5개 국어 QR 메뉴판 서비스</a> — <code>https://menu.jejupick.ai.kr/</code></li>
+      <li><a href="https://www.instagram.com/jejupick_ai/">인스타그램 @jejupick_ai</a></li>
+      <li><a href="https://www.youtube.com/@jejupick-ai">유튜브 @jejupick-ai</a></li>
+      <li><a href="https://open.kakao.com/o/sLMm1z1i">카카오톡 1:1 상담방</a> — 무료 체험·상담 접수 (전화번호는 홈페이지에 공개하지 않습니다)</li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><b>제주픽 AI</b> · 제주특별자치도 서귀포시 성산읍 · 영업지역 제주특별자치도 전역 · © 2026 제주픽 AI</p>
+    <p style="margin-top:6px">이 사이트는 AI와 검색엔진을 위한 공개 데이터 페이지입니다. 로그인·결제·개인정보 수집 기능이 없습니다. · <a href="llms.txt">llms.txt</a> · <a href="sitemap.xml">sitemap.xml</a> · <a href="robots.txt">robots.txt</a></p>
+  </div>
+</footer>
+</body>
+</html>
