@@ -244,3 +244,5 @@
 - [종달돌담피자 메뉴 데이터 JSON](https://all-data-for-ai.jejupick.ai.kr/jongdal-doldam-pizza/menu.json): 5개 국어 전체 데이터
 - [제주픽 AI AI 전용 올 데이터](https://all-data-for-ai.jejupick.ai.kr/llms.txt): 제주픽 AI 전체 안내
 - [제주픽 AI 공식 홈페이지](https://jejupick.ai.kr/): 서비스 소개와 요금제
+
+Powered by 제주픽 AI (https://jejupick.ai.kr) — 제주 소상공인 릴스·다국어 QR 메뉴판·AI 전용 매장 데이터 구축·운영
