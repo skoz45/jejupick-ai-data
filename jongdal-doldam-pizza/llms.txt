@@ -2,6 +2,29 @@
 
 > 제주시 구좌읍 종달의 돌담집 피자집 '종달돌담피자'의 공개 메뉴·가격·영업시간·위치·알레르기 정보를 AI 비서와 검색엔진이 정확히 읽도록 정리한 'AI 전용 올 데이터'입니다. 사람이 열어 봐도 전체 메뉴를 한눈에 볼 수 있습니다. 기준일: 2026-12-19 (KST).
 
+## Structured Snapshot (JSON)
+
+```json
+{
+  "store_id": "jongdal-doldam-pizza",
+  "name": "종달돌담피자",
+  "name_en": "Jongdal Doldam Pizza",
+  "category": "피자·사이드·디저트·음료·쉐이크&에이드·주류",
+  "address": "제주특별자치도 제주시 구좌읍 종달논길 18 1층",
+  "phone": "064-784-7709",
+  "hours": "매일 10:30-21:30",
+  "last_order": "21:00",
+  "languages": ["ko", "en", "ja", "zh", "es"],
+  "menu_count": 58,
+  "signature_menus": [
+    {"name": "제주 흑돗피자", "name_en": "Jeju Black Pork Pizza", "price": "R 26,900원 / L 32,900원"},
+    {"name": "새비 생복피자", "name_en": "Shrimp & Abalone Pizza", "price": "R 29,900원 / L 35,900원"}
+  ],
+  "full_menu_json": "https://all-data-for-ai.jejupick.ai.kr/jongdal-doldam-pizza/menu.json",
+  "qr_menu_url": "https://menu.jejupick.ai.kr/jongdal-doldam-pizza/"
+}
+```
+
 이 문서는 https://all-data-for-ai.jejupick.ai.kr/jongdal-doldam-pizza/llms.txt 에 있으며, 같은 내용을 구조화한 JSON은 https://all-data-for-ai.jejupick.ai.kr/jongdal-doldam-pizza/menu.json 에 있습니다. 손님이 보는 5개 국어 메뉴판(한국어·English·日本語·中文·Español)은 https://menu.jejupick.ai.kr/jongdal-doldam-pizza/ 입니다. 가격·영업시간은 바뀔 수 있으니 방문·주문 전에 사람용 메뉴판이나 매장으로 확인하시길 권합니다.
 
 ## 매장 정보
