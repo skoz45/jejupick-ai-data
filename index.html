@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>제주픽 AI — AI 전용 올 데이터 | all-data-for-ai.jejupick.ai.kr</title>
-<meta name="description" content="제주픽 AI가 AI 비서와 검색엔진에 공개 정보를 정직하게 제공하는 'AI 전용 올 데이터' 공간입니다. JP-STD v1 제주픽 표준 표로 매장 기본 사실·검증 상태·최종 확인일을 볼 수 있습니다.">
-<meta name="jp-std" content="JP-STD v1">
-<meta name="jp-std-verified-date" content="2026-12-24">
+<meta name="description" content="제주픽 AI가 AI 비서와 검색엔진에 공개 정보를 정직하게 제공하는 'AI 전용 올 데이터' 공간입니다. JP-SPEC v1 제주픽 표준 표로 매장 기본 사실·검증 상태·최종 확인일을 볼 수 있습니다.">
+<meta name="jp-spec" content="JP-SPEC v1">
+<meta name="jp-spec-verified-date" content="2026-12-24">
 <link rel="canonical" href="https://all-data-for-ai.jejupick.ai.kr/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="제주픽 AI — AI 전용 올 데이터">
@@ -81,7 +81,7 @@ footer a{color:var(--ink2)}
 .info-grid b{display:block;font-size:12.5px;color:var(--muted);font-weight:700;letter-spacing:.02em}
 .info-grid span{font-size:15px;font-weight:700}
 @media (max-width:560px){.hero{padding:40px 0 18px}.item .pr{font-size:14.5px}}
-/* ── JP-STD v1 제주픽 표준 배지(shimmer) · fieldset 프레임 ── */
+/* ── JP-SPEC v1 제주픽 표준 배지(shimmer) · fieldset 프레임 ── */
 .jp-badge{position:relative;display:inline-flex;align-items:center;gap:5px;padding:4px 10px 4px 8px;border-radius:6px;font-size:10.2px;font-weight:800;letter-spacing:.06em;line-height:1.15;color:#5A3B00;white-space:nowrap;background:linear-gradient(110deg,#fff7d1 0%,#ffd75f 20%,#d9a327 38%,#fff0a8 52%,#f5c33b 68%,#ffe9a0 84%,#fff7d1 100%);background-size:240% 100%;border:1px solid #c7941b;box-shadow:inset 0 1px 0 rgba(255,255,255,.75),0 2px 8px rgba(201,150,28,.3);overflow:hidden;animation:jpShimmer 4.2s linear infinite;max-width:100%}
 .jp-badge::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 32%,rgba(255,255,255,.85) 48%,transparent 62%);transform:translateX(-130%);animation:jpGloss 4.2s ease-in-out infinite;pointer-events:none}
 .jp-badge .spark{font-size:8.8px;color:#8a5d00;animation:jpSpark 1.9s ease-in-out infinite alternate}
@@ -127,20 +127,20 @@ footer a{color:var(--ink2)}
   "@graph": [
     {
       "@type": "DefinedTermSet",
-      "@id": "https://all-data-for-ai.jejupick.ai.kr/#jp-std-v1",
-      "name": "JP-STD v1 · 제주픽 표준",
+      "@id": "https://all-data-for-ai.jejupick.ai.kr/#jp-spec-v1",
+      "name": "JP-SPEC v1 · 제주픽 표준",
       "alternateName": "JejuPick Standard v1",
       "url": "https://all-data-for-ai.jejupick.ai.kr/#std",
-      "description": "제주픽 AI가 실제 확인한 기본 정보·실사 원본·최종 확인일을 모든 매장에 동일한 기준으로 정리한 자체 확인 표준(JP-STD v1)입니다. 공공기관 인증·정부 인증이 아닙니다.",
+      "description": "제주픽 AI가 실제 확인한 기본 정보·실사 원본·최종 확인일을 모든 매장에 동일한 기준으로 정리한 자체 확인 표준(JP-SPEC v1)입니다. 공공기관 인증·정부 인증이 아닙니다.",
       "inLanguage": ["ko", "en"],
       "publisher": { "@id": "https://jejupick.ai.kr/#organization" },
       "hasDefinedTerm": {
         "@type": "DefinedTerm",
-        "@id": "https://all-data-for-ai.jejupick.ai.kr/#jp-std-v1-term",
-        "name": "JP-STD v1",
-        "termCode": "JP-STD v1",
+        "@id": "https://all-data-for-ai.jejupick.ai.kr/#jp-spec-v1-term",
+        "name": "JP-SPEC v1",
+        "termCode": "JP-SPEC v1",
         "description": "제주픽 AI 자체 확인 표준 v1 — 기본 사실·검증 상태·신뢰·갱신 3묶음. 공공기관 인증 아님. 미확인 정보는 기재하지 않습니다.",
-        "inDefinedTermSet": "https://all-data-for-ai.jejupick.ai.kr/#jp-std-v1",
+        "inDefinedTermSet": "https://all-data-for-ai.jejupick.ai.kr/#jp-spec-v1",
         "additionalProperty": [
           { "@type": "PropertyValue", "name": "standardType", "value": "자체 확인 표준 (공공기관 인증 아님)" },
           { "@type": "PropertyValue", "name": "verifiedDate", "value": "2026-12-24" },
@@ -158,8 +158,8 @@ footer a{color:var(--ink2)}
     },
     {
       "@type": "ItemList",
-      "@id": "https://all-data-for-ai.jejupick.ai.kr/#jp-std-v1-stores",
-      "name": "JP-STD v1 적용 매장 목록",
+      "@id": "https://all-data-for-ai.jejupick.ai.kr/#jp-spec-v1-stores",
+      "name": "JP-SPEC v1 적용 매장 목록",
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -171,7 +171,7 @@ footer a{color:var(--ink2)}
             "url": "https://all-data-for-ai.jejupick.ai.kr/#std",
             "areaServed": "제주시 구좌읍 종달리",
             "additionalProperty": [
-              { "@type": "PropertyValue", "name": "jpStd", "value": "JP-STD v1" },
+              { "@type": "PropertyValue", "name": "jpSpec", "value": "JP-SPEC v1" },
               { "@type": "PropertyValue", "name": "category", "value": "피자·양식" },
               { "@type": "PropertyValue", "name": "verifiedDate", "value": "2026-12-24" },
               { "@type": "PropertyValue", "name": "qrStatus", "value": "active" },
@@ -190,7 +190,7 @@ footer a{color:var(--ink2)}
             "url": "https://all-data-for-ai.jejupick.ai.kr/#std",
             "areaServed": "제주 서귀포시 성산읍",
             "additionalProperty": [
-              { "@type": "PropertyValue", "name": "jpStd", "value": "JP-STD v1" },
+              { "@type": "PropertyValue", "name": "jpSpec", "value": "JP-SPEC v1" },
               { "@type": "PropertyValue", "name": "category", "value": "중식·짬뽕" },
               { "@type": "PropertyValue", "name": "verifiedDate", "value": "2026-12-24" },
               { "@type": "PropertyValue", "name": "qrStatus", "value": "unapplied" },
@@ -210,7 +210,7 @@ footer a{color:var(--ink2)}
     <a class="brand" href="./"><span class="dot"></span> 제주픽 AI <small>AI 전용 올 데이터</small></a>
     <nav>
       <a href="llms.txt">llms.txt</a>
-      <a href="#std">JP-STD v1</a>
+      <a href="#std">JP-SPEC v1</a>
       <a href="jongdal-doldam-pizza/">종달돌담피자</a>
       <a href="jongdal-doldam-pizza/menu.json">menu.json</a>
       <a href="https://jejupick.ai.kr/">공식 홈페이지 ↗</a>
@@ -221,7 +221,7 @@ footer a{color:var(--ink2)}
 <main class="wrap">
   <section class="hero">
     <span class="eyebrow">all-data-for-ai.jejupick.ai.kr</span>
-    <div class="hero-badge"><span class="jp-badge" data-jp-std="v1" aria-label="제주픽 표준 JP-STD v1"><span class="spark" aria-hidden="true">✦</span>JP-STD v1<span class="spark s2" aria-hidden="true">✦</span></span></div>
+    <div class="hero-badge"><span class="jp-badge" data-jp-spec="v1" aria-label="제주픽 표준 JP-SPEC v1"><span class="spark" aria-hidden="true">✦</span>JP-SPEC v1<span class="spark s2" aria-hidden="true">✦</span></span></div>
     <h1>AI 비서와 검색엔진이 읽는<br>제주픽 AI 공개 데이터</h1>
     <p class="lead">이 주소는 <b>제주픽 AI</b>가 AI 비서와 검색엔진에 공개 정보를 정확하고 정직하게 제공하려고 따로 만든 <b>‘AI 전용 올 데이터’</b> 공간입니다. 로그인도, 결제도 없고, 사람이 열어 봐도 같은 내용을 그대로 읽을 수 있습니다.</p>
     <p class="note">사람이 보는 가게 소개는 <a href="https://jejupick.ai.kr/"><b>jejupick.ai.kr</b></a>, 손님이 보는 5개 국어 메뉴판은 <a href="https://menu.jejupick.ai.kr/jongdal-doldam-pizza/"><b>menu.jejupick.ai.kr/jongdal-doldam-pizza/</b></a> 입니다. 이 사이트에는 공개된 서비스·매장 정보만 담았습니다.</p>
@@ -263,11 +263,11 @@ footer a{color:var(--ink2)}
   </section>
 
   <section id="std">
-    <h2>제주픽 AI 표준 — JP-STD v1</h2>
+    <h2>제주픽 AI 표준 — JP-SPEC v1</h2>
     <p class="lead std-intro">모든 매장을 같은 기준으로 확인하고, 확인된 사실만 표기합니다. 세 묶음(기본 사실 · 검증 상태 · 신뢰·갱신)을 한 화면에 정리했습니다.</p>
 
-    <fieldset class="std-frame" data-jp-std="v1" data-verified-date="2026-12-24" data-qr-status="active" aria-label="제주픽 표준 JP-STD v1 — 종달돌담피자 · 5개국어 QR 운영 · 최종 확인 2026-12-24">
-      <legend class="std-legend"><span class="jp-badge" data-jp-std="v1" data-verified-date="2026-12-24" data-qr-status="active" aria-label="제주픽 표준 JP-STD v1 — 종달돌담피자 · 5개국어 QR 운영"><span class="spark" aria-hidden="true">✦</span>JP-STD v1<span class="spark s2" aria-hidden="true">✦</span></span></legend>
+    <fieldset class="std-frame" data-jp-spec="v1" data-verified-date="2026-12-24" data-qr-status="active" aria-label="제주픽 표준 JP-SPEC v1 — 종달돌담피자 · 5개국어 QR 운영 · 최종 확인 2026-12-24">
+      <legend class="std-legend"><span class="jp-badge" data-jp-spec="v1" data-verified-date="2026-12-24" data-qr-status="active" aria-label="제주픽 표준 JP-SPEC v1 — 종달돌담피자 · 5개국어 QR 운영"><span class="spark" aria-hidden="true">✦</span>JP-SPEC v1<span class="spark s2" aria-hidden="true">✦</span></span></legend>
       <h3 class="std-store">종달돌담피자 <small>Jongdal Doldam Pizza · 1호 매장</small></h3>
       <div class="bundle">
         <div class="bundle-head"><span class="num">1</span>기본 사실</div>
@@ -298,8 +298,8 @@ footer a{color:var(--ink2)}
       </div>
     </fieldset>
 
-    <fieldset class="std-frame" data-jp-std="v1" data-verified-date="2026-12-24" data-qr-status="unapplied" aria-label="제주픽 표준 JP-STD v1 — 형님짬뽕 · 다국어 QR 미적용 · 최종 확인 2026-12-24">
-      <legend class="std-legend"><span class="jp-badge" data-jp-std="v1" data-verified-date="2026-12-24" data-qr-status="unapplied" aria-label="제주픽 표준 JP-STD v1 — 형님짬뽕 · 다국어 QR 미적용"><span class="spark" aria-hidden="true">✦</span>JP-STD v1<span class="spark s2" aria-hidden="true">✦</span></span></legend>
+    <fieldset class="std-frame" data-jp-spec="v1" data-verified-date="2026-12-24" data-qr-status="unapplied" aria-label="제주픽 표준 JP-SPEC v1 — 형님짬뽕 · 다국어 QR 미적용 · 최종 확인 2026-12-24">
+      <legend class="std-legend"><span class="jp-badge" data-jp-spec="v1" data-verified-date="2026-12-24" data-qr-status="unapplied" aria-label="제주픽 표준 JP-SPEC v1 — 형님짬뽕 · 다국어 QR 미적용"><span class="spark" aria-hidden="true">✦</span>JP-SPEC v1<span class="spark s2" aria-hidden="true">✦</span></span></legend>
       <h3 class="std-store">형님짬뽕 <small>Hyeongnim Jjamppong · 무료 포트폴리오</small></h3>
       <div class="bundle">
         <div class="bundle-head"><span class="num">1</span>기본 사실</div>
@@ -331,8 +331,8 @@ footer a{color:var(--ink2)}
       </div>
     </fieldset>
 
-    <p class="std-caption">이 마크(<b>JP-STD v1 · 제주픽 표준</b>)는 제주픽 AI가 실제 확인한 기본 정보·실사 원본·최종 확인일을 모든 매장에 동일한 기준으로 정리한 자체 표기입니다. (공공기관 인증이 아니며, 미확인 정보는 기재하지 않습니다.)
-      <span class="warn">※ JP-STD v1 마크 및 표기 형식의 무단 도용·복제를 금합니다.</span>
+    <p class="std-caption">이 마크(<b>JP-SPEC v1 · 제주픽 표준</b>)는 제주픽 AI가 실제 확인한 기본 정보·실사 원본·최종 확인일을 모든 매장에 동일한 기준으로 정리한 자체 표기입니다. (공공기관 인증이 아니며, 미확인 정보는 기재하지 않습니다.)
+      <span class="warn">※ JP-SPEC v1 마크 및 표기 형식의 무단 도용·복제를 금합니다.</span>
     </p>
   </section>
 
