@@ -88,8 +88,11 @@ footer a{color:var(--ink2)}
 @keyframes jpGloss{0%{transform:translateX(-130%);opacity:0}58%{transform:translateX(-130%);opacity:0}72%{opacity:.42}88%{opacity:.42}100%{transform:translateX(130%);opacity:0}}
 .hero-badge{margin-bottom:16px}
 .std-intro{max-width:780px}
-.std-frame{position:relative;margin:0 0 22px;padding:26px 22px 20px;border:1.5px solid rgba(201,150,28,.75);border-radius:14px;background:linear-gradient(180deg,rgba(255,248,222,.72),rgba(255,255,255,.92) 120px);box-shadow:0 6px 20px rgba(120,86,10,.08);min-width:0}
-.std-legend{margin:0 0 0 18px;padding:0 10px;text-align:left;max-width:calc(100% - 18px)}
+.std-frame{position:relative;margin:0 0 22px;padding:26px 22px 20px;border:1.5px solid transparent;border-radius:10px;background:linear-gradient(180deg,#fdf7e7,#fefcf9 120px) padding-box,linear-gradient(135deg,#a87c24 0%,#f3d778 48%,#8c6419 100%) border-box;box-shadow:0 6px 20px rgba(120,86,10,.08);min-width:0}
+.std-frame[data-jp-tier="bronze"]{background:linear-gradient(180deg,#fdf7e7,#fefcf9 120px) padding-box,linear-gradient(135deg,#a86c43 0%,#dfb18c 48%,#8c5634 100%) border-box}
+.std-frame[data-jp-tier="silver"]{background:linear-gradient(180deg,#fdf7e7,#fefcf9 120px) padding-box,linear-gradient(135deg,#8e99a4 0%,#e4ecf3 48%,#76808a 100%) border-box}
+.std-frame[data-jp-tier="gold"]{background:linear-gradient(180deg,#fdf7e7,#fefcf9 120px) padding-box,linear-gradient(135deg,#a87c24 0%,#f3d778 48%,#8c6419 100%) border-box}
+.std-legend{margin:0 0 0 18px;padding:0 10px;text-align:left;max-width:calc(100% - 18px);background:var(--cream);border-radius:4px}
 .std-frame .std-store{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin:2px 0 14px;font-size:19px;letter-spacing:-.02em}
 .std-frame .std-store small{font-size:13px;font-weight:600;color:var(--muted)}
 .bundle{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--white);margin-top:12px}
@@ -141,9 +144,40 @@ footer a{color:var(--ink2)}
         "additionalProperty": [
           { "@type": "PropertyValue", "name": "standardType", "value": "자체 확인 표준 (공공기관 인증 아님)" },
           { "@type": "PropertyValue", "name": "verifiedDate", "value": "2026-12-24" },
-          { "@type": "PropertyValue", "name": "appliesTo", "value": "제주픽 AI 공개 매장 데이터 (all-data-for-ai.jejupick.ai.kr)" }
+          { "@type": "PropertyValue", "name": "appliesTo", "value": "제주픽 AI 공개 매장 데이터 (all-data-for-ai.jejupick.ai.kr)" },
+          { "@type": "PropertyValue", "name": "tierScale", "value": "bronze·silver·gold — 대략적 정보 충실도 기준(1~2개 항목 여유치 있음) · 공공기관 인증 아님" }
         ]
       }
+    },
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://all-data-for-ai.jejupick.ai.kr/#jp-spec-v1-tiers",
+      "name": "JP-SPEC v1 등급 기준 (대략적 정보 충실도)",
+      "alternateName": "JP-SPEC v1 Tier Scale",
+      "description": "JP-SPEC v1 표시 등급(bronze·silver·gold)은 매장 정보 충실도를 나타내는 제주픽 AI 자체의 대략적 기준이며, 1~2개 세부 항목의 여유가 있는 참고 지표입니다. 공공기관 인증·정부 인증이 아니며 법적 자격이나 품질 보증을 뜻하지 않습니다.",
+      "inLanguage": ["ko", "en"],
+      "publisher": { "@id": "https://jejupick.ai.kr/#organization" },
+      "isPartOf": { "@id": "https://all-data-for-ai.jejupick.ai.kr/#jp-spec-v1" },
+      "hasDefinedTerm": [
+        {
+          "@type": "DefinedTerm",
+          "name": "bronze",
+          "termCode": "JP-SPEC-v1-bronze",
+          "description": "기본 매장 정보(지역·업종·영업시간·연락처 등)와 실사 원본 사진이 확인된 기본 표준 매장."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "silver",
+          "termCode": "JP-SPEC-v1-silver",
+          "description": "기본 표준에 더해 메뉴 가격·다국어 QR 메뉴판 등 손님 편의 정보까지 폭넓게 확인·제공되는 확장 표준 매장(세부 항목은 매장 여건에 따라 일부 유동적)."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "gold",
+          "termCode": "JP-SPEC-v1-gold",
+          "description": "실사·가격·다국어 QR·알레르기·편의시설·정기 갱신 등 주요 정보와 관리 요소가 거의 모두 갖춰진 최상위 표준 매장(1~2개 세부 항목 여유치 있음)."
+        }
+      ]
     },
     {
       "@type": "Organization",
@@ -169,6 +203,7 @@ footer a{color:var(--ink2)}
             "areaServed": "제주시 구좌읍 종달리",
             "additionalProperty": [
               { "@type": "PropertyValue", "name": "jpSpec", "value": "JP-SPEC v1" },
+              { "@type": "PropertyValue", "name": "jpSpecTier", "value": "gold" },
               { "@type": "PropertyValue", "name": "category", "value": "피자·양식" },
               { "@type": "PropertyValue", "name": "verifiedDate", "value": "2026-12-24" },
               { "@type": "PropertyValue", "name": "qrStatus", "value": "active" },
@@ -188,6 +223,7 @@ footer a{color:var(--ink2)}
             "areaServed": "제주 서귀포시 성산읍",
             "additionalProperty": [
               { "@type": "PropertyValue", "name": "jpSpec", "value": "JP-SPEC v1" },
+              { "@type": "PropertyValue", "name": "jpSpecTier", "value": "bronze" },
               { "@type": "PropertyValue", "name": "category", "value": "중식·짬뽕" },
               { "@type": "PropertyValue", "name": "verifiedDate", "value": "2026-12-24" },
               { "@type": "PropertyValue", "name": "qrStatus", "value": "unapplied" },
