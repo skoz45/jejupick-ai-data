@@ -81,17 +81,20 @@ footer a{color:var(--ink2)}
 .info-grid b{display:block;font-size:12.5px;color:var(--muted);font-weight:700;letter-spacing:.02em}
 .info-grid span{font-size:15px;font-weight:700}
 @media (max-width:560px){.hero{padding:40px 0 18px}.item .pr{font-size:14.5px}}
-/* ── JP-SPEC v1 제주픽 표준 3D 메탈 배지(70% 슬림 + 은은한 쉬머) · fieldset 프레임 ── */
-.jp-badge{position:relative;display:inline-flex;align-items:center;height:23px;width:auto;max-width:100%;overflow:hidden;line-height:0;vertical-align:middle;background:transparent;clip-path:polygon(4px 0,calc(100% - 4px) 0,100% 4px,100% calc(100% - 4px),calc(100% - 4px) 100%,4px 100%,0 calc(100% - 4px),0 4px)}
+/* ── JP-SPEC v1 제주픽 표준 3D 메탈 배지(70% 슬림 + 빛 바통 싱크) · fieldset 프레임 ── */
+@property --jp-angle{syntax:'<angle>';inherits:false;initial-value:0deg}
+.jp-badge{position:relative;display:inline-flex;align-items:center;height:23px;width:auto;max-width:100%;overflow:hidden;line-height:0;vertical-align:middle;background:transparent;clip-path:polygon(4px 0,calc(100% - 4px) 0,100% 4px,100% calc(100% - 4px),calc(100% - 4px) 100%,4px 100%,0 calc(100% - 4px),0 4px);animation:jpBadgePulse 6s linear infinite}
 .jp-badge img{display:block;height:23px;width:auto;max-width:100%;object-fit:contain;filter:drop-shadow(0 1px 2px rgba(90,60,10,.22))}
-.jp-badge::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 34%,rgba(255,255,255,.9) 48%,transparent 62%);transform:translateX(-130%);opacity:0;animation:jpGloss 5.2s ease-in-out infinite;pointer-events:none;mix-blend-mode:screen}
-@keyframes jpGloss{0%{transform:translateX(-130%);opacity:0}58%{transform:translateX(-130%);opacity:0}72%{opacity:.42}88%{opacity:.42}100%{transform:translateX(130%);opacity:0}}
+.jp-badge::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 32%,rgba(255,255,255,.95) 48%,transparent 64%);transform:translateX(140%);opacity:0;animation:jpGloss 6s linear infinite;pointer-events:none;mix-blend-mode:screen}
+@keyframes jpBorderOrbit{from{--jp-angle:360deg}to{--jp-angle:0deg}}
+@keyframes jpGloss{0%,6%{transform:translateX(140%);opacity:0}8.5%{opacity:.5}11%{opacity:.78}14%{opacity:.8}17%{opacity:.45}19%{transform:translateX(-140%);opacity:0}100%{transform:translateX(-140%);opacity:0}}
+@keyframes jpBadgePulse{0%,6%{filter:brightness(1)}10%{filter:brightness(1.09)}14%{filter:brightness(1.09)}19%,100%{filter:brightness(1)}}
 .hero-badge{margin-bottom:16px}
 .std-intro{max-width:780px}
-.std-frame{position:relative;margin:0 0 22px;padding:26px 22px 20px;border:1.5px solid transparent;border-radius:10px;background:linear-gradient(180deg,#fdf7e7,#fefcf9 120px) padding-box,linear-gradient(135deg,#a87c24 0%,#f3d778 48%,#8c6419 100%) border-box;box-shadow:0 6px 20px rgba(120,86,10,.08);min-width:0}
-.std-frame[data-jp-tier="bronze"]{background:linear-gradient(180deg,#fdf7e7,#fefcf9 120px) padding-box,linear-gradient(135deg,#a86c43 0%,#dfb18c 48%,#8c5634 100%) border-box}
-.std-frame[data-jp-tier="silver"]{background:linear-gradient(180deg,#fdf7e7,#fefcf9 120px) padding-box,linear-gradient(135deg,#8e99a4 0%,#e4ecf3 48%,#76808a 100%) border-box}
-.std-frame[data-jp-tier="gold"]{background:linear-gradient(180deg,#fdf7e7,#fefcf9 120px) padding-box,linear-gradient(135deg,#a87c24 0%,#f3d778 48%,#8c6419 100%) border-box}
+.std-frame{--jp-angle:0deg;position:relative;margin:0 0 22px;padding:26px 22px 20px;border:1.5px solid transparent;border-radius:10px;background:linear-gradient(180deg,#fdf7e7,#fefcf9 120px) padding-box,linear-gradient(135deg,#a87c24 0%,#f3d778 48%,#8c6419 100%) border-box;box-shadow:0 6px 20px rgba(120,86,10,.08);min-width:0;animation:jpBorderOrbit 6s linear infinite}
+.std-frame[data-jp-tier="bronze"]{background:linear-gradient(180deg,#fdf7e7,#fefcf9 120px) padding-box,linear-gradient(135deg,#a86c43 0%,#dfb18c 48%,#8c5634 100%) border-box;background:linear-gradient(180deg,#fdf7e7,#fefcf9 120px) padding-box,conic-gradient(from var(--jp-angle,0deg),#fdebd9 0deg,#f3d2b4 4deg,#e3b793 9deg,#cf9f78 14deg,#b77e55 20deg,#a86c43 28deg,#b57b51 70deg,#98603a 120deg,#c08a62 170deg,#8c5634 220deg,#a56b42 270deg,#9a6039 315deg,#a86c43 338deg,#cf9f78 346deg,#e3b793 352deg,#f3d2b4 357deg,#fdebd9 360deg) border-box}
+.std-frame[data-jp-tier="silver"]{background:linear-gradient(180deg,#fdf7e7,#fefcf9 120px) padding-box,linear-gradient(135deg,#8e99a4 0%,#e4ecf3 48%,#76808a 100%) border-box;background:linear-gradient(180deg,#fdf7e7,#fefcf9 120px) padding-box,conic-gradient(from var(--jp-angle,0deg),#ffffff 0deg,#f2f7fc 4deg,#dae4ee 9deg,#bcc8d4 14deg,#a2aeba 20deg,#94a0ac 28deg,#a8b4bf 70deg,#8b97a3 120deg,#b3bfca 170deg,#7e8a96 220deg,#98a4b0 270deg,#8e99a4 315deg,#a8b4bf 338deg,#d0dbe6 346deg,#e8f0f8 352deg,#f6fafe 357deg,#ffffff 360deg) border-box}
+.std-frame[data-jp-tier="gold"]{background:linear-gradient(180deg,#fdf7e7,#fefcf9 120px) padding-box,linear-gradient(135deg,#a87c24 0%,#f3d778 48%,#8c6419 100%) border-box;background:linear-gradient(180deg,#fdf7e7,#fefcf9 120px) padding-box,conic-gradient(from var(--jp-angle,0deg),#fff6d0 0deg,#fce39e 4deg,#f1cc6a 9deg,#d9aa40 14deg,#bd8f2c 20deg,#b08028 28deg,#c0912e 70deg,#a67922 120deg,#c79630 170deg,#966b1e 220deg,#b2822a 270deg,#a27622 315deg,#b2822a 338deg,#d9aa40 346deg,#f1cc6a 352deg,#fce39e 357deg,#fff6d0 360deg) border-box}
 .std-legend{margin:0 0 0 18px;padding:0 10px;text-align:left;max-width:calc(100% - 18px);background:var(--cream);border-radius:4px}
 .std-frame .std-store{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin:2px 0 14px;font-size:19px;letter-spacing:-.02em}
 .std-frame .std-store small{font-size:13px;font-weight:600;color:var(--muted)}
@@ -106,8 +109,9 @@ footer a{color:var(--ink2)}
 .bundle dd .muted{font-weight:600;color:var(--muted)}
 .std-caption{margin:14px 0 0;font-size:12.5px;line-height:1.6;color:var(--muted)}
 .std-caption .warn{display:block;margin-top:4px;color:#7a5a12;font-weight:600}
-@media (max-width:560px){.std-frame{padding:22px 12px 14px}.std-legend{margin-left:14px;padding:0 4px;max-width:calc(100% - 14px)}.jp-badge,.jp-badge img{height:21px;max-width:calc(100vw - 56px)}.bundle dl{grid-template-columns:1fr}}
-@media (prefers-reduced-motion:reduce){.jp-badge::after{animation:none!important;display:none}}
+@media (max-width:760px){.jp-badge,.jp-badge::after{animation-delay:-.3s}}
+@media (max-width:560px){.std-frame{padding:22px 12px 14px}.std-legend{margin-left:14px;padding:0 4px;max-width:calc(100% - 14px)}.jp-badge,.jp-badge img{height:21px;max-width:calc(100vw - 56px)}.jp-badge,.jp-badge::after{animation-delay:-.54s}.bundle dl{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.std-frame{animation:none!important;--jp-angle:312deg}.jp-badge{animation:none!important;filter:none!important}.jp-badge::after{animation:none!important;display:none}}
 </style>
 <script type="application/ld+json">
 {
