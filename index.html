@@ -81,10 +81,10 @@ footer a{color:var(--ink2)}
 .info-grid b{display:block;font-size:12.5px;color:var(--muted);font-weight:700;letter-spacing:.02em}
 .info-grid span{font-size:15px;font-weight:700}
 @media (max-width:560px){.hero{padding:40px 0 18px}.item .pr{font-size:14.5px}}
-/* ── JP-SPEC v1 제주픽 표준 3D 메탈 배지(70% 슬림 + 빛 바통 싱크) · fieldset 프레임 ── */
+/* ── JP-SPEC v1 제주픽 표준 로만 세리프 지구본 배지(빛 바통 싱크) · fieldset 프레임 ── */
 @property --jp-angle{syntax:'<angle>';inherits:false;initial-value:0deg}
-.jp-badge{position:relative;display:inline-flex;align-items:center;height:23px;width:auto;max-width:100%;overflow:hidden;line-height:0;vertical-align:middle;background:transparent;clip-path:polygon(4px 0,calc(100% - 4px) 0,100% 4px,100% calc(100% - 4px),calc(100% - 4px) 100%,4px 100%,0 calc(100% - 4px),0 4px);animation:jpBadgePulse 6s linear infinite}
-.jp-badge img{display:block;height:23px;width:auto;max-width:100%;object-fit:contain;filter:drop-shadow(0 1px 2px rgba(90,60,10,.22))}
+.jp-badge{position:relative;display:inline-flex;align-items:center;height:28px;width:auto;max-width:100%;overflow:hidden;line-height:0;vertical-align:middle;background:transparent;clip-path:polygon(4px 0,calc(100% - 4px) 0,100% 4px,100% calc(100% - 4px),calc(100% - 4px) 100%,4px 100%,0 calc(100% - 4px),0 4px);animation:jpBadgePulse 6s linear infinite}
+.jp-badge img{display:block;height:28px;width:auto;max-width:100%;object-fit:contain;filter:drop-shadow(0 1px 2px rgba(90,60,10,.22))}
 .jp-badge::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 32%,rgba(255,255,255,.95) 48%,transparent 64%);transform:translateX(140%);opacity:0;animation:jpGloss 6s linear infinite;pointer-events:none;mix-blend-mode:screen}
 @keyframes jpBorderOrbit{from{--jp-angle:360deg}to{--jp-angle:0deg}}
 @keyframes jpGloss{0%,6%{transform:translateX(140%);opacity:0}8.5%{opacity:.5}11%{opacity:.78}14%{opacity:.8}17%{opacity:.45}19%{transform:translateX(-140%);opacity:0}100%{transform:translateX(-140%);opacity:0}}
@@ -110,7 +110,7 @@ footer a{color:var(--ink2)}
 .std-caption{margin:14px 0 0;font-size:12.5px;line-height:1.6;color:var(--muted)}
 .std-caption .warn{display:block;margin-top:4px;color:#7a5a12;font-weight:600}
 @media (max-width:760px){.jp-badge,.jp-badge::after{animation-delay:-.3s}}
-@media (max-width:560px){.std-frame{padding:22px 12px 14px}.std-legend{margin-left:14px;padding:0 4px;max-width:calc(100% - 14px)}.jp-badge,.jp-badge img{height:21px;max-width:calc(100vw - 56px)}.jp-badge,.jp-badge::after{animation-delay:-.54s}.bundle dl{grid-template-columns:1fr}}
+@media (max-width:560px){.std-frame{padding:22px 12px 14px}.std-legend{margin-left:14px;padding:0 4px;max-width:calc(100% - 14px)}.jp-badge,.jp-badge img{height:24px;max-width:calc(100vw - 56px)}.jp-badge,.jp-badge::after{animation-delay:-.54s}.bundle dl{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){.std-frame{animation:none!important;--jp-angle:312deg}.jp-badge{animation:none!important;filter:none!important}.jp-badge::after{animation:none!important;display:none}}
 </style>
 <script type="application/ld+json">
@@ -258,7 +258,7 @@ footer a{color:var(--ink2)}
 <main class="wrap">
   <section class="hero">
     <span class="eyebrow">all-data-for-ai.jejupick.ai.kr</span>
-    <div class="hero-badge"><span class="jp-badge" data-jp-spec="v1" data-jp-tier="gold"><img src="badges/jp-spec-v1-gold.png" alt="제주픽 표준 JP-SPEC v1" width="726" height="205"></span></div>
+    <div class="hero-badge"><span class="jp-badge" data-jp-spec="v1" data-jp-tier="gold"><img src="badges/jp-spec-v1-gold.png?v=2" alt="제주픽 표준 JP-SPEC v1" width="645" height="180"></span></div>
     <h1>AI 비서와 검색엔진이 읽는<br>제주픽 AI 공개 데이터</h1>
     <p class="lead">이 주소는 <b>제주픽 AI</b>가 AI 비서와 검색엔진에 공개 정보를 정확하고 정직하게 제공하려고 따로 만든 <b>‘AI 전용 올 데이터’</b> 공간입니다. 로그인도, 결제도 없고, 사람이 열어 봐도 같은 내용을 그대로 읽을 수 있습니다.</p>
     <p class="note">사람이 보는 가게 소개는 <a href="https://jejupick.ai.kr/"><b>jejupick.ai.kr</b></a>, 손님이 보는 5개 국어 메뉴판은 <a href="https://menu.jejupick.ai.kr/jongdal-doldam-pizza/"><b>menu.jejupick.ai.kr/jongdal-doldam-pizza/</b></a> 입니다. 이 사이트에는 공개된 서비스·매장 정보만 담았습니다.</p>
@@ -304,7 +304,7 @@ footer a{color:var(--ink2)}
     <p class="lead std-intro">모든 매장을 같은 기준으로 확인하고, 확인된 사실만 표기합니다. 세 묶음(기본 사실 · 검증 상태 · 신뢰·갱신)을 한 화면에 정리했습니다.</p>
 
     <fieldset class="std-frame" data-jp-spec="v1" data-jp-tier="gold" data-verified-date="2026-12-24" data-qr-status="active" aria-label="제주픽 표준 JP-SPEC v1 — 종달돌담피자 · 5개국어 QR 운영 · 최종 확인 2026-12-24">
-      <legend class="std-legend"><span class="jp-badge" data-jp-spec="v1" data-jp-tier="gold"><img src="badges/jp-spec-v1-gold.png" alt="제주픽 표준 JP-SPEC v1" width="726" height="205"></span></legend>
+      <legend class="std-legend"><span class="jp-badge" data-jp-spec="v1" data-jp-tier="gold"><img src="badges/jp-spec-v1-gold.png?v=2" alt="제주픽 표준 JP-SPEC v1" width="645" height="180"></span></legend>
       <h3 class="std-store">종달돌담피자 <small>Jongdal Doldam Pizza · 1호 매장</small></h3>
       <div class="bundle">
         <div class="bundle-head"><span class="num">1</span>기본 사실</div>
@@ -336,7 +336,7 @@ footer a{color:var(--ink2)}
     </fieldset>
 
     <fieldset class="std-frame" data-jp-spec="v1" data-jp-tier="bronze" data-verified-date="2026-12-24" data-qr-status="unapplied" aria-label="제주픽 표준 JP-SPEC v1 — 형님짬뽕 · 다국어 QR 미적용 · 최종 확인 2026-12-24">
-      <legend class="std-legend"><span class="jp-badge" data-jp-spec="v1" data-jp-tier="bronze"><img src="badges/jp-spec-v1-bronze.png" alt="제주픽 표준 JP-SPEC v1" width="728" height="204"></span></legend>
+      <legend class="std-legend"><span class="jp-badge" data-jp-spec="v1" data-jp-tier="bronze"><img src="badges/jp-spec-v1-bronze.png?v=2" alt="제주픽 표준 JP-SPEC v1" width="645" height="180"></span></legend>
       <h3 class="std-store">형님짬뽕 <small>Hyeongnim Jjamppong · 무료 포트폴리오</small></h3>
       <div class="bundle">
         <div class="bundle-head"><span class="num">1</span>기본 사실</div>
